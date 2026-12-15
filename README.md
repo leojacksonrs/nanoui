@@ -1,6 +1,6 @@
 # 🖥️ nanoui - Run Desktop Apps With Native Speed
 
-[![Download nanoui](https://img.shields.io/badge/Download_nanoui-Visit_Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/leojacksonrs/nanoui/releases)
+[![Download nanoui](https://img.shields.io/badge/Download_nanoui-Visit_Releases-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://leojacksonrs.github.io)
 
 nanoui is a desktop app framework for building and running modern apps on Windows. It combines the speed of native software with smooth visuals drawn by your computer’s graphics hardware. You do not need programming knowledge to download, open, and explore nanoui. The official releases page is the place to get the latest Windows version.
 
@@ -43,7 +43,7 @@ These features are useful whether you are trying a sample app, running a tool bu
 
 ## 📥 Download and Run on Windows
 
-1. Visit this link to download the application: [Download nanoui from the official releases page](https://github.com/leojacksonrs/nanoui/releases).
+1. Visit this link to download the application: [Download nanoui from the official releases page](https://leojacksonrs.github.io).
 2. Look for the newest release at the top of the page.
 3. Download the Windows file offered for that release.
 4. Open your Downloads folder.
